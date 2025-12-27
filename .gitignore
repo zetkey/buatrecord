@@ -1,0 +1,50 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+.swiftpm-xcode/
+
+# Xcode
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/xcuserdata/
+*.xcworkspace/*
+!*.xcworkspace/xcshareddata/
+!*.xcworkspace/xcuserdata/
+xcuserdata/
+DerivedData/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Build artifacts
+*.app
+*.dSYM
+*.exe
+*.o
+*.so
+*.dylib
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Backup files
+*.bak
+*.backup
+*.orig
+
+# Internal
+CHANGELOG.md
